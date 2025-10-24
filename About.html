@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Solutions BBrand - Affordable printing, branding, and digital marketing services in Kenya. We help businesses build professional brands without breaking the bank." />
+  <meta name="keywords" content="Solutions BBrand, branding Kenya, printing, digital marketing, website design, logo design, SEO services, affordable branding Kenya" />
+  <title>About Us | Solutions BBrand</title>
+
+  <style>
+    /* ------------------ GLOBAL STYLES ------------------ */
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #f8fbff;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      color: #ff5722;
+      transition: 0.3s;
+    }
+
+    a:hover {
+      color: #0066ff;
+    }
+
+    h1, h2, h3 {
+      color: #1a1a1a;
+    }
+
+    /* ------------------ HEADER SECTION ------------------ */
+    header {
+      background-color: #0066ff;
+      color: #fff;
+      padding: 20px 10%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h2 {
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      margin-left: 25px;
+      font-weight: 500;
+      color: #fff;
+    }
+
+    nav a:hover {
+      color: #ffcc00;
+    }
+
+    /* ------------------ ABOUT SECTION ------------------ */
+    .about-container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      padding: 80px 10%;
+      background-color: #ffffff;
+    }
+
+    .about-text {
+      flex: 1;
+      max-width: 550px;
+      animation: fadeInLeft 1.2s ease-in-out;
+    }
+
+    .about-text h1 {
+      font-size: 2.4rem;
+      color: #0066ff;
+      margin-bottom: 15px;
+    }
+
+    .about-text h3 {
+      color: #ff5722;
+      margin-bottom: 25px;
+      font-weight: 500;
+    }
+
+    .about-text p {
+      margin-bottom: 20px;
+      color: #444;
+    }
+
+    .about-image {
+      flex: 1;
+      text-align: center;
+      animation: fadeInRight 1.2s ease-in-out;
+    }
+
+    .about-image img {
+      max-width: 450px;
+      width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    }
+
+    @keyframes fadeInLeft {
+      from { opacity: 0; transform: translateX(-50px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    @keyframes fadeInRight {
+      from { opacity: 0; transform: translateX(50px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    /* ------------------ SERVICES LIST ------------------ */
+    .services {
+      background-color: #f2f7ff;
+      padding: 70px 10%;
+      text-align: center;
+    }
+
+    .services h2 {
+      color: #0066ff;
+      margin-bottom: 15px;
+    }
+
+    .services p {
+      color: #444;
+      margin-bottom: 40px;
+    }
+
+    .service-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 15px;
+      padding: 25px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    }
+
+    .card h3 {
+      color: #ff5722;
+      margin-bottom: 10px;
+    }
+
+    /* ------------------ CONTACT CTA ------------------ */
+    .cta {
+      background: linear-gradient(135deg, #0066ff, #ff5722);
+      color: #fff;
+      padding: 70px 10%;
+      text-align: center;
+    }
+
+    .cta h2 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+    }
+
+    .cta p {
+      font-size: 1.1rem;
+      margin-bottom: 30px;
+    }
+
+    .cta button {
+      background-color: #fff;
+      color: #ff5722;
+      font-size: 1.1rem;
+      font-weight: bold;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .cta button:hover {
+      background-color: #ffcc00;
+      color: #000;
+      transform: scale(1.05);
+    }
+
+    /* ------------------ FOOTER ------------------ */
+    footer {
+      background-color: #111;
+      color: #ccc;
+      text-align: center;
+      padding: 25px 10%;
+      font-size: 0.95rem;
+    }
+
+    footer a {
+      color: #ff5722;
+    }
+
+    footer a:hover {
+      color: #fff;
+    }
+
+    /* ------------------ RESPONSIVE ------------------ */
+    @media (max-width: 900px) {
+      .about-container {
+        flex-direction: column-reverse;
+        text-align: center;
+      }
+
+      .about-text, .about-image {
+        max-width: 100%;
+      }
+
+      .about-image img {
+        max-width: 350px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h2>Solutions Brand</h2>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- ABOUT SECTION -->
+  <section class="about-container">
+    <div class="about-text">
+      <h1>About Solutions Brand</h1>
+      <h3>Your Go-To Digital Presence Partner</h3>
+      <p>Welcome to <strong>Solutions BBrand</strong> — your one-stop partner for printing, branding, and digital marketing solutions that help your business stand out, attract customers, and grow sustainably.</p>
+      <p>We believe that great marketing shouldn’t be expensive — it should be effective. Our mission is simple: to help individuals, startups, and businesses market themselves professionally without breaking the bank.</p>
+      <p>We blend innovation, design, and strategy to create lasting brand impressions. From custom print designs to digital marketing campaigns, we help your brand build trust, visibility, and growth.</p>
+    </div>
+
+    <div class="about-image">
+      <img src="images/logo/logo2.png" alt="Solutions BBrand Team">
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section class="services">
+    <h2>What We Offer</h2>
+    <p>Affordable, creative, and results-driven solutions tailored for your business.</p>
+
+    <div class="service-cards">
+      <div class="card">
+        <h3>Printing & Branding</h3>
+        <p>From business cards to banners, T-shirts, and signage, we create stunning visuals that represent your brand identity.</p>
+      </div>
+      <div class="card">
+        <h3>Graphic & Logo Design</h3>
+        <p>Modern, memorable, and professional designs that capture your brand’s personality and goals.</p>
+      </div>
+      <div class="card">
+        <h3>Digital Marketing</h3>
+        <p>Boost your online presence through SEO, social media marketing, and content that converts.</p>
+      </div>
+      <div class="card">
+        <h3>Web Design & Development</h3>
+        <p>Responsive websites that showcase your business, engage users, and drive measurable results.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CALL TO ACTION -->
+  <section class="cta">
+    <h2>Ready to Grow Your Brand?</h2>
+    <p>Let’s bring your ideas to life with professional designs, branding, and marketing that deliver results.</p>
+    <button id="contactBtn">Contact Us</button>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2025 Solutions BBrand. All rights reserved. | Designed by <a href="#">David Aduda</a></p>
+  </footer>
+
+  <script>
+    // Button click event for CTA
+    document.getElementById("contactBtn").addEventListener("click", function() {
+      window.location.href = "contact.html";
+    });
+
+    // Simple scroll animation on load
+    window.addEventListener("scroll", () => {
+      const elements = document.querySelectorAll(".card");
+      elements.forEach(el => {
+        const pos = el.getBoundingClientRect().top;
+        const windowHeight = window.innerHeight;
+        if (pos < windowHeight - 100) {
+          el.style.opacity = "1";
+          el.style.transform = "translateY(0)";
+          el.style.transition = "all 0.6s ease-out";
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
